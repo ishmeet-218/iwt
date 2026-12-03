@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal | Chitkara University</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background:#FFFDF5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Skip Link */
+.skip-link{
+    position:absolute;
+    left:-9999px;
+}
+.skip-link:focus{
+    left:10px;
+    top:10px;
+    background:#C4A484;
+    color:#fff;
+    padding:10px;
+    z-index:1000;
+    border-radius:4px;
+}
+header{
+    background:#5C4033;
+    color:white;
+    padding:1rem 2rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:1.5rem;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#C4A484;
+}
+.container{
+    max-width:1100px;
+    margin:2rem auto;
+    padding:0 1rem;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:2rem;
+}
+.card{
+    background:white;
+    padding:1.5rem;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom:1.5rem;
+}
+.card h2{
+    color:#C4A484;
+    margin-bottom:1rem;
+    border-bottom:2px solid #edf2f7;
+    padding-bottom:0.5rem;
+}
+.form-group{
+    margin-bottom:1rem;
+}
+.form-group label{
+    display:block;
+    margin-bottom:0.3rem;
+    font-weight:600;
+}
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:0.6rem;
+    border:1px solid #cbd5e0;
+    border-radius:4px;
+}
+/* Success Alert */
+.alert{
+    padding:0.75rem;
+    background:#f5efe6;
+    color:#5C4033;
+    border-left:4px solid #C4A484;
+    margin-bottom:1rem;
+    border-radius:4px;
+}
+.btn{
+    background:#5C4033;
+    color:#C4A484;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    background:#C4A484;
+    color:white;
+}
+a:focus,
+button:focus,
+input:focus,
+textarea:focus{
+    outline:3px solid #C4A484;
+    outline-offset:2px;
+}
+aside ul{
+    padding-left:20px;
+}
+aside a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+aside a:hover{
+    color:#C4A484;
+}
+footer{
+    text-align:center;
+    padding:1.5rem;
+    background:#5C4033;
+    color:#a0aec0;
+    margin-top:2rem;
+}
+.portal-image{
+    width:100%;
+    border-radius:8px;
+    margin-top:1rem;
+}
+@media (max-width:768px){
+    .container{
+        grid-template-columns:1fr;
+    }
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
+<header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#support">Support & Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="container">
+<main id="main-content">
+<section id="dashboard" class="card">
+    <h2>Welcome, Student</h2>
+    <p>
+        Access your academic performance, enrolled courses,
+        attendance records, and college announcements from this dashboard.
+    </p>
+    <img src="student.jpg"
+         alt="Student portal dashboard preview"
+         class="portal-image">
+</section>
+<section id="courses" class="card">
+    <h2>My Courses</h2>
+    <ul>
+        <li>Internet and Web Technologies</li>
+        <li>Data Structures</li>
+        <li>Operating Systems</li>
+        <li>Database Management Systems</li>
+    </ul>
+</section>
+<section id="support" class="card">
+    <h2>Submit Feedback / Query</h2>
+    <div id="feedback-alert"
+         class="alert"
+         role="alert"
+         aria-live="polite">
+        Thank you! Your submission has been received successfully.
+    </div>
+    <form id="portal-form">
+        <div class="form-group">
+            <label for="student-name">Full Name</label>
+            <input
+                type="text"
+                id="student-name"
+                name="student-name"
+                required
+                aria-required="true"
+                placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+            <label for="student-email">Email Address</label>
+            <input
+                type="email"
+                id="student-email"
+                name="student-email"
+                required
+                aria-required="true"
+                placeholder="student@chitkara.edu.in">
+        </div>
+        <div class="form-group">
+            <label for="message">Message / Issue</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                aria-required="true"
+                placeholder="Describe your query..."></textarea>
+        </div>
+        <button
+            type="submit"
+            class="btn"
+            aria-label="Submit Feedback Form">
+            Submit
+        </button>
+    </form>
+</section>
+</main>
+<aside>
+<section class="card">
+    <h2>Quick Links</h2>
+
+    <ul>
+        <li><a href="#">Exams & Grades</a></li>
+        <li><a href="#">Attendance Record</a></li>
+        <li><a href="#">Fee Payment Portal</a></li>
+    </ul>
+</section>
+</aside>
+</div>
+<footer>
+    <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

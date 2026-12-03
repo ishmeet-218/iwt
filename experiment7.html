@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    form {
+      border: 2px solid black;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <i><center>My Details</center></i>
+  </header>
+  <main>
+    <div>
+      <form>
+        <!-- Name -->
+        <label>Name:</label>
+        <input type="text" name="name" required minlength="3" maxlength="50"><br><br>
+        <!-- Age -->
+        <label>Age:</label>
+        <input type="number" name="age" required min="18" max="65"><br><br>
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" name="password" required minlength="8"
+               pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}">
+        <small>At least 8 chars, include uppercase, lowercase, number</small><br><br>
+        <!-- Country -->
+        <label>Country:</label>
+        <input type="text" name="country" required><br><br>
+        <!-- Address -->
+        <label>Address:</label>
+        <input type="text" name="address" required><br><br>
+        <!-- Course -->
+        <label>Course:</label>
+        <input type="text" name="course" required><br><br>
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+        <!-- Roll No -->
+        <label>Roll No.:</label>
+        <input type="number" name="roll" required min="1" max="9999"><br><br>
+        <!-- Field -->
+        <label>Field:</label>
+        <select name="field" required>
+          <option value="">--Select--</option>
+          <option>Football</option>
+          <option>Pickleball</option>
+          <option>Basketball</option>
+          <option>Tennis</option>
+        </select><br><br>
+
+        <!-- Feedback -->
+        <label>
+          <input type="checkbox" name="feedback" value="yes">
+          Provide feedback below
+        </label><br><br>
+        <textarea name="text" minlength="5" maxlength="200"></textarea><br><br>
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </form>
+    </div>
+  </main>
+</body>
+</html>
