@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo Classes and Pseudo Elements</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:30px;
+    text-align:center;
+}
+h1{
+    color:#2b6cb0;
+}
+/* Card */
+.card{
+    width:300px;
+    margin:30px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+/* Pseudo-Class */
+button{
+    padding:10px 20px;
+    border:none;
+    background:#2b6cb0;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+/* :hover */
+button:hover{
+    background:#1a4e8a;
+}
+/* :active */
+button:active{
+    background:red;
+}
+/* :focus */
+input:focus{
+    outline:3px solid orange;
+}
+
+/* Pseudo-Element ::before */
+h2::before{
+    content:"★ ";
+    color:gold;
+}
+/* Pseudo-Element ::after */
+h2::after{
+    content:" ★";
+    color:gold;
+}
+/* First Letter */
+p::first-letter{
+    font-size:30px;
+    color:red;
+}
+/* First Line */
+p::first-line{
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Pseudo Classes & Pseudo Elements Demo</h1>
+<div class="card">
+    <h2>Student Profile</h2>
+    <p>
+        Welcome to the student portal of Chitkara University.
+        This page demonstrates pseudo-classes and pseudo-elements.
+    </p>
+    <br>
+    <input type="text" placeholder="Enter Your Name">
+    <br><br>
+    <button>Click Me</button>
+</div>
+</body>
+</html>

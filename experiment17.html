@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Transform, Transition & Animation</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f4f4f4;
+    text-align:center;
+    padding:40px;
+}
+h1{
+    color:#2b6cb0;
+    margin-bottom:30px;
+}
+/* Card */
+.card{
+    width:300px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    /* Transition */
+    transition: transform 0.5s ease;
+}
+/* Transform + Transition */
+.card:hover{
+    transform: scale(1.1);
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+    transition: transform 0.5s ease;
+}
+/* Image Transform */
+.card img:hover{
+    transform: rotate(5deg);
+}
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#2b6cb0;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition: all 0.4s ease;
+}
+/* Button Hover */
+.btn:hover{
+    background:#1a4e8a;
+    transform: translateY(-5px);
+}
+/* Keyframe Animation */
+.animated-heading{
+    animation: colorChange 3s infinite;
+}
+@keyframes colorChange{
+    0%{
+        color:red;
+    }
+    50%{
+        color:green;
+    }
+    100%{
+        color:blue;
+    }
+}
+/* Moving Box Animation */
+.box{
+    width:80px;
+    height:80px;
+    background:orange;
+    margin:30px auto;
+    animation: moveBox 4s infinite;
+}
+@keyframes moveBox{
+    0%{
+        transform:translateX(0);
+    }
+    50%{
+        transform:translateX(200px);
+    }
+    100%{
+        transform:translateX(0);
+    }
+}
+
+</style>
+</head>
+<body>
+<h1 class="animated-heading">
+    CSS Animation Demo
+</h1>
+<div class="card">
+    <img src="https://via.placeholder.com/300x180"
+         alt="Student Portal">
+    <h2>Student Portal</h2>
+    <p>
+        Hover over this card, image, and button
+        to see Transform and Transition effects.
+    </p>
+    <a href="#" class="btn">Explore</a>
+</div>
+
+<div class="box"></div>
+</body>
+</html>
