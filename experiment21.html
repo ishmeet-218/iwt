@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>College Event</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f4f4f4;
+      }
+
+      header {
+        background: #2b6cb0;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      nav {
+        background: #333;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+        padding: 20px;
+      }
+
+      .event-card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .event-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+
+      button {
+        background: #2b6cb0;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin-top: 15px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #1a4e8a;
+      }
+
+      /* Responsive Design */
+
+      @media (max-width: 768px) {
+        nav a {
+          display: block;
+          margin: 10px 0;
+        }
+
+        .container {
+          width: 95%;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+      }
+
+      footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>College Annual Tech Fest 2026</h1>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Events</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+      <div class="event-card">
+        <img src="https://via.placeholder.com/800x400" alt="College Event" />
+
+        <h2>Innovation Summit</h2>
+
+        <p>
+          Join the annual technology festival and explore innovation, robotics,
+          AI, coding competitions, and workshops conducted by industry experts.
+        </p>
+
+        <button>Register Now</button>
+      </div>
+    </div>
+
+    <footer>© 2026 College Event Webpage</footer>
+  </body>
+</html>

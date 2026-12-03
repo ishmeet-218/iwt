@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Website Maintenance</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background: #fffdf5;
+        color: #333;
+      }
+
+      header {
+        background: #5c4033;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      nav {
+        background: #5c4033;
+        padding: 15px;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #c4a484;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+        padding: 20px;
+      }
+
+      .card {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      }
+
+      .card h2 {
+        color: #c4a484;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #edf2f7;
+        padding-bottom: 8px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #5c4033;
+        color: #c4a484;
+        text-decoration: none;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #c4a484;
+        color: white;
+      }
+
+      input {
+        padding: 8px;
+        border: 1px solid #cbd5e0;
+        border-radius: 4px;
+      }
+
+      input:focus {
+        outline: 2px solid #c4a484;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        nav ul {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .container {
+          width: 95%;
+        }
+      }
+
+      footer {
+        background: #5c4033;
+        color: #a0aec0;
+        text-align: center;
+        padding: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Chitkara University</h1>
+      <p>Website Maintenance and Validation Demo</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <section id="home" class="card">
+        <h2>Welcome</h2>
+
+        <p>
+          This webpage demonstrates website maintenance, accessibility
+          improvements, validation, and responsive design.
+        </p>
+      </section>
+
+      <section id="courses" class="card">
+        <h2>Available Courses</h2>
+
+        <ul>
+          <li>B.E CSE</li>
+          <li>BCA</li>
+          <li>MCA</li>
+          <li>Data Science</li>
+        </ul>
+
+        <br />
+
+        <a href="#" class="btn">Learn More</a>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact Us</h2>
+
+        <form>
+          <label for="name">Name:</label>
+          <br /><br />
+
+          <input type="text" id="name" required />
+
+          <br /><br />
+
+          <label for="email">Email:</label>
+          <br /><br />
+
+          <input type="email" id="email" required />
+
+          <br /><br />
+
+          <button class="btn">Submit</button>
+        </form>
+      </section>
+    </div>
+
+    <footer>© 2026 Chitkara University</footer>
+  </body>
+</html>
