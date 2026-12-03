@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News Portal</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background:#FFFDF5;
+    color:#333;
+}
+/* Header */
+header{
+    background:#5C4033;
+    color:white;
+    text-align:center;
+    padding:3vh;
+}
+header h1{
+    font-size:3vw;
+}
+/* Navigation */
+nav{
+    background:#5C4033;
+    padding:1rem;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:2rem;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#C4A484;
+}
+/* Main Layout */
+.container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:20px;
+    padding:20px 0;
+}
+.news{
+    flex:3;
+}
+           .sidebar{
+    flex:1;
+}
+.card{
+    background:white;
+    padding:1.5rem;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+.card h2{
+    color:#C4A484;
+    margin-bottom:10px;
+    border-bottom:2px solid #edf2f7;
+    padding-bottom:8px;
+}
+.card ul{
+    padding-left:20px;
+}
+.card li{
+    margin-bottom:8px;
+}
+/* Footer */
+footer{
+    background:#5C4033;
+    color:#a0aec0;
+    text-align:center;
+    padding:15px;
+}
+/* Tablet View */
+@media(max-width:768px){
+    header h1{
+        font-size:5vw;
+    }
+    .container{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+}
+/* Mobile View */
+@media(max-width:480px){
+    header h1{
+        font-size:7vw;
+    }
+    .card{
+        padding:1rem;
+    }
+    body{
+        font-size:14px;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>News Portal</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Education</a></li>
+    </ul>
+</nav>
+<div class="container">
+    <section class="news">
+        <div class="card">
+            <h2>Breaking News</h2>
+            <p>
+                Latest updates from around the world. This section
+                automatically adjusts according to screen size.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Technology News</h2>
+            <p>
+                Read the latest technology updates and innovations.
+            </p>
+        </div>
+    </section>
+
+    <aside class="sidebar">
+        <div class="card">
+            <h2>Trending Topics</h2>
+            <ul>
+                <li>Artificial Intelligence</li>
+                <li>Web Development</li>
+                <li>Cyber Security</li>
+            </ul>
+        </div>
+    </aside>
+</div>
+<footer>
+    <p>&copy; 2026 Responsive News Portal</p>
+</footer>
+</body>
+</html>
